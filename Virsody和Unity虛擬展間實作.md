@@ -43,10 +43,29 @@ VR: Oculus-Quest2
 5.	打磨場景細節。
 6.	VR部分使用C#語言編寫script來實現移動和視角轉動
 
-## DEMO
+## 五、成果與結論
+
+虛擬展間在近年來逐漸受到重視，並已在各領域應用。
+
+藝術館可以用虛擬展間舉辦線上展覽，讓觀眾不必親臨現場也能欣賞藝術作品。
+
+企業可以利用虛擬展間舉辦線上產品發表會，讓客戶深入地了解產品。
+
 ```
 Virsody線上展間 : https://virsody.io/r/isu10903070
 ```
 ```
 UnityVR展間 : https://www.youtube.com/watch?v=eMP0fmyXkTM
 ```
+## 六、參考資料
+[1]	 C#教學: https://unity.com/how-to/learning-c-sharp-unity-beginners
+
+[2]	 VR教學: https://learn.unity.com/
+
+[3]	 Virsody手冊: https://hei-dong-chuang-zao.gitbook.io/virsody-guide/
+
+[4]	 Blender手冊https://docs.blender.org/manual/zh-hant/2.81/about/introduction.html
+
+[5]	Sketchfab Blog : https://sketchfab.com/blogs/community?ref=header
+
+[6]	Oculus Quest2: [https://www. meta.com/tw/quest/products/quest-2/](https://www.%20meta.com/tw/quest/products/quest-2/)
