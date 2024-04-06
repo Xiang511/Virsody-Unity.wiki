@@ -43,6 +43,8 @@ VR: Oculus-Quest2
 5.	打磨場景細節。
 6.	VR部分使用C#語言編寫script來實現移動和視角轉動
 
+[Virsody專案建置過程](https://github.com/Xiang511/Virsody-Unity/wiki/Virsody%E5%B0%88%E6%A1%88%E5%BB%BA%E7%BD%AE%E9%81%8E%E7%A8%8B)
+
 ## 五、成果與結論
 
 虛擬展間在近年來逐漸受到重視，並已在各領域應用。
