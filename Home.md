@@ -16,3 +16,14 @@
 我們期待這個創新的方式能夠為參訪者提供一個豐富而方便的參觀體驗。
 
 未來，也將持續優化虛擬展間，讓參訪者可以獲得更加豐富的參觀體驗。
+
+## Sketchfab應用與Blender物件製作
+
+主要用來匯入現成物件，加速開發進度。
+
+此網站提供轉檔功能十分實用，且可以將製作好的物件以3D型態呈現在瀏覽器上，供使用者觀賞作品細節。
+
+### DEMO
+![image](https://github.com/Xiang511/Virsody-Unity/assets/120042360/a7dd29fe-a768-4f8d-ac1e-c5ec5ff98eb4)
+
+[點擊前往SketchFab](https://sketchfab.com/isucsie2023/models)
