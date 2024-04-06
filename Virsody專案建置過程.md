@@ -56,6 +56,8 @@
 
 ## 成品 目前已累積1800+觀看次數
 
+![image](https://github.com/Xiang511/Virsody-Unity/assets/120042360/70f369bc-ef5d-4ba7-95d5-c6fdd4793cc1)
+
 網址: [https://virsody.io/r/isu10903070](https://virsody.io/r/isu10903070)
 
 
