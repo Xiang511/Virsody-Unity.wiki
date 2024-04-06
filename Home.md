@@ -35,7 +35,7 @@
 ### DEMO
 ![image](https://github.com/Xiang511/Virsody-Unity/assets/120042360/a7dd29fe-a768-4f8d-ac1e-c5ec5ff98eb4)
 
-[觀看文整文章](https://github.com/Xiang511/Virsody-Unity/wiki/Sketchfab%E6%87%89%E7%94%A8%E8%88%87Blender%E7%89%A9%E4%BB%B6%E8%A3%BD%E4%BD%9C#%E9%81%A0%E8%B7%9D%E9%81%99%E6%8E%A7%E8%B6%85%E9%9F%B3%E6%B3%A2%E9%A9%85%E9%B3%A5%E5%99%A8)
+[觀看完整文章](https://github.com/Xiang511/Virsody-Unity/wiki/Sketchfab%E6%87%89%E7%94%A8%E8%88%87Blender%E7%89%A9%E4%BB%B6%E8%A3%BD%E4%BD%9C#%E9%81%A0%E8%B7%9D%E9%81%99%E6%8E%A7%E8%B6%85%E9%9F%B3%E6%B3%A2%E9%A9%85%E9%B3%A5%E5%99%A8)
 
 [點擊前往SketchFab](https://sketchfab.com/isucsie2023/models) 
 
