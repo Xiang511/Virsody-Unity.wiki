@@ -46,3 +46,38 @@
 選擇"Build and Run"以在Oculus設備上測試應用程序。
 
 根據Oculus Store的要求準備應用程序的上傳和發佈。
+
+---
+
+## Unity場景建置
+
+第一步: 新增一3D專案
+
+![image](https://github.com/Xiang511/Virsody-Unity/assets/120042360/a6c69740-50b3-4d14-a0eb-d52087b41778)
+
+第二步: 根據設計圖進行場景建模
+
+![image](https://github.com/Xiang511/Virsody-Unity/assets/120042360/6cf8b514-2b9c-41b3-a050-43060b1a8ec9)
+
+實際成果
+
+![image](https://github.com/Xiang511/Virsody-Unity/assets/120042360/dea04764-1913-4dcc-8eeb-5b12aa8a0f32)
+
+### 設定VR
+
+建立一物體 並綁定鏡頭
+
+![image](https://github.com/Xiang511/Virsody-Unity/assets/120042360/e0f01b45-3528-466b-a371-b7804a8c4705)
+
+添加C#程式碼使其具備移動功能
+
+![image](https://github.com/Xiang511/Virsody-Unity/assets/120042360/09bf3ec7-c310-4fa1-8276-af4ae80fb20a)
+
+![image](https://github.com/Xiang511/Virsody-Unity/assets/120042360/1931d38f-eeeb-4cef-a0f2-90b73aeadbaa)
+
+## DEMO
+
+![image](https://github.com/Xiang511/Virsody-Unity/assets/120042360/81b894e8-9b28-493b-95f9-6d9ab6db3994)
+
+[https://www.youtube.com/watch?v=eMP0fmyXkTM](https://www.youtube.com/watch?v=eMP0fmyXkTM)
+
