@@ -43,6 +43,8 @@ VR: Oculus-Quest2
 5.	打磨場景細節。
 6.	VR部分使用C#語言編寫script來實現移動和視角轉動
 
+[Blender物件製作過程](https://github.com/Xiang511/Virsody-Unity/wiki/Sketchfab%E6%87%89%E7%94%A8%E8%88%87Blender%E7%89%A9%E4%BB%B6%E8%A3%BD%E4%BD%9C)
+
 [Virsody專案建置過程](https://github.com/Xiang511/Virsody-Unity/wiki/Virsody%E5%B0%88%E6%A1%88%E5%BB%BA%E7%BD%AE%E9%81%8E%E7%A8%8B)
 
 [Unity專案建置過程](https://github.com/Xiang511/Virsody-Unity/wiki/Unity%E5%B0%88%E6%A1%88%E5%BB%BA%E7%BD%AE%E9%81%8E%E7%A8%8B)
